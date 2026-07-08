@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+smoke_test.db
+.qdrant_smoke/
+.claude/
+.coverage
+.pytest_cache/
+htmlcov/
+.qdrant_data/
